@@ -1,0 +1,26 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+
+# Streamlit local settings
+.streamlit/secrets.toml
+
+# Data and Excel files (prevents uploading proprietary data to GitHub)
+*.xlsx
+*.xlsm
+*.xls
+*.csv
+
+# Temporary files created by Excel
+~$*.xlsx
+~$*.xlsm
